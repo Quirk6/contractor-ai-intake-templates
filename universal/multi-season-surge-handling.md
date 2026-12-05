@@ -25,7 +25,7 @@ Most contractor answering services are configured for a single dominant surge pa
 
 **Concurrent call expectations:** 8 to 25 simultaneous calls during peak afternoons. AI services field these in parallel; live receptionist teams queue them.
 
-**Reference:** [Phoenix HVAC summer surge playbook](https://oncrew.ai/blog/phoenix-hvac-answering-service-summer-surge-playbook-2026)
+**Reference:** [Phoenix HVAC summer surge playbook](https://oncrew.ai/answering/hvac/phoenix)
 
 ### 2. Freeze events
 
@@ -44,7 +44,7 @@ Most contractor answering services are configured for a single dominant surge pa
 
 **Concurrent call expectations:** 30 to 100 simultaneous calls in the 6-hour window after thaw begins. This is where most answering services that work fine the rest of the year fail.
 
-**Reference:** [Freeze-week call surge playbook for plumbers](https://oncrew.ai/blog/freeze-week-call-surge-playbook-plumbers)
+**Reference:** [Freeze-week call surge playbook for plumbers](https://oncrew.ai/answering/plumbers)
 
 ### 3. Storm cells (hurricane, tornado, derecho, hail, high wind)
 
@@ -63,7 +63,7 @@ Most contractor answering services are configured for a single dominant surge pa
 
 **Concurrent call expectations:** 20 to 50 simultaneous calls in the 48-hour window after landfall for a 4-truck shop.
 
-**Reference:** [Storm-week call surge playbook for roofers](https://oncrew.ai/blog/storm-week-call-surge-playbook-roofers)
+**Reference:** [Storm-week call surge playbook for roofers](https://oncrew.ai/tools/storm-week-bill-simulator)
 
 ## Cross-cutting safety ordering
 
@@ -113,11 +113,11 @@ If the vendor cannot answer these confidently, they have not been configured for
 ## References
 
 - [Best AI answering services for contractors in 2026](https://oncrew.ai/blog/best-ai-answering-services-contractors-2026)
-- [AI receptionist cost report 2026 for contractors](https://oncrew.ai/blog/ai-receptionist-cost-report-2026-contractors)
-- [Houston multi-season playbook](https://oncrew.ai/blog/houston-contractor-answering-service-multi-season-playbook-2026)
-- [Phoenix HVAC summer surge playbook](https://oncrew.ai/blog/phoenix-hvac-answering-service-summer-surge-playbook-2026)
-- [Storm-week call surge playbook for roofers](https://oncrew.ai/blog/storm-week-call-surge-playbook-roofers)
-- [Freeze-week call surge playbook for plumbers](https://oncrew.ai/blog/freeze-week-call-surge-playbook-plumbers)
+- [AI receptionist cost report 2026 for contractors](https://oncrew.ai/resources/contractor-answering-service-cost)
+- [Houston multi-season playbook](https://oncrew.ai/answering/hvac/houston)
+- [Phoenix HVAC summer surge playbook](https://oncrew.ai/answering/hvac/phoenix)
+- [Storm-week call surge playbook for roofers](https://oncrew.ai/tools/storm-week-bill-simulator)
+- [Freeze-week call surge playbook for plumbers](https://oncrew.ai/answering/plumbers)
 
 ## License
 

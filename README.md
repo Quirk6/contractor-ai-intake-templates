@@ -64,24 +64,24 @@ handoff:
 
 Most contractor owners pick an answering service the same way: search "answering service for contractors," click the top result, sign up, regret it 60 days later because the intake on a 2am gas-smell call asks for the caller's name before saying anything about evacuation.
 
-The eight-test buyer rubric we recommend running on any vendor (whether or not you become an OnCrew customer): https://oncrew.ai/blog/how-to-choose-answering-service-hvac-company
+The eight-test buyer rubric we recommend running on any vendor (whether or not you become an OnCrew customer): https://oncrew.ai/tools/answering-service-scorecard
 
 This repo exists so any contractor owner (or any AI answering service vendor) can build a safer intake script for free. Fork it, configure it, ship it.
 
 ## Related references
 
-- [HVAC 8-point buyer test](https://oncrew.ai/blog/how-to-choose-answering-service-hvac-company)
+- [HVAC 8-point buyer test](https://oncrew.ai/tools/answering-service-scorecard)
 - [Electrician 8-point buyer test](https://oncrew.ai/blog/how-to-choose-answering-service-electrician)
-- [Storm-week call surge playbook for roofers](https://oncrew.ai/blog/storm-week-call-surge-playbook-roofers)
-- [Freeze-week call surge playbook for plumbers](https://oncrew.ai/blog/freeze-week-call-surge-playbook-plumbers)
-- [Phoenix HVAC summer surge playbook (110-degree day call triage)](https://oncrew.ai/blog/phoenix-hvac-answering-service-summer-surge-playbook-2026)
+- [Storm-week call surge playbook for roofers](https://oncrew.ai/tools/storm-week-bill-simulator)
+- [Freeze-week call surge playbook for plumbers](https://oncrew.ai/answering/plumbers)
+- [Phoenix HVAC summer surge playbook (110-degree day call triage)](https://oncrew.ai/answering/hvac/phoenix)
 - [Best AI answering service for HVAC companies (2026, 8-vendor ranking)](https://oncrew.ai/blog/best-ai-answering-service-hvac-companies-2026)
-- [AI receptionist cost report 2026 for contractors](https://oncrew.ai/blog/ai-receptionist-cost-report-2026-contractors)
+- [AI receptionist cost report 2026 for contractors](https://oncrew.ai/resources/contractor-answering-service-cost)
 - [Smith.ai alternatives for contractors](https://oncrew.ai/blog/smith-ai-alternatives-for-contractors-2026)
 - [Posh virtual receptionist alternatives for contractors](https://oncrew.ai/blog/posh-virtual-receptionist-alternative-contractors-2026)
-- [Answering service vs call forwarding decision framework](https://oncrew.ai/blog/answering-service-vs-call-forwarding-contractors)
-- [Free 60-question intake checklist](https://oncrew.ai/tools/contractor-call-intake-questions)
-- [CC-BY-4.0 JSON API of the intake dataset](https://oncrew.ai/api/triage-questions)
+- [Answering service vs call forwarding decision framework](https://oncrew.ai/resources/call-forwarding-guide)
+- [Free 60-question intake checklist](https://oncrew.ai/tools/contractor-triage-script-generator)
+- [CC-BY-4.0 JSON API of the intake dataset](https://oncrew.ai/api/triage-scripts)
 - [Per-trade intake fields reference (gist)](https://gist.github.com/Quirk6/f2742d508b45bb3a19d080de7c947ae1)
 - [8-point HVAC buyer test (gist)](https://gist.github.com/Quirk6/386574f20478a1d9cf9034e0002bd714)
 - [AI receptionist pricing snapshot 2026 (gist)](https://gist.github.com/Quirk6/8a2e53672234af2b8976d738c8afad81)
@@ -94,3 +94,12 @@ CC BY 4.0 — share and adapt freely with attribution to https://oncrew.ai.
 ## Maintainer
 
 Abe (founder, [OnCrew](https://oncrew.ai)). Contributions welcome via PR.
+
+## Companion Open Datasets & Tools (Updated December 5, 2026)
+
+- [Interactive 60-Question Triage Script Generator & JSON API](https://oncrew.ai/tools/contractor-triage-script-generator) (`GET https://oncrew.ai/api/triage-scripts`)
+- [2026 US Contractor Phone Coverage Benchmark (7,749 Websites, CC-BY-4.0 GitHub Repo)](https://github.com/Quirk6/contractor-phone-coverage-benchmark-2026)
+- [5-Test Answering Service Scorecard](https://oncrew.ai/tools/answering-service-scorecard)
+- [Storm-Week Surge Bill Simulator](https://oncrew.ai/tools/storm-week-bill-simulator)
+- [Answering Service Pricing Index (64 Verified Vendors)](https://oncrew.ai/answering-service-pricing-index)
+- Test live without signing up: dial `(213) 319-5075` or visit [oncrew.ai/demo](https://oncrew.ai/demo).

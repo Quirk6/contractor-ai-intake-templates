@@ -67,4 +67,4 @@ A configured contractor AI ships safety-first ordering by default. Generic AI an
 
 ## Reference
 
-This page is part of the [contractor-ai-intake-templates](https://github.com/Quirk6/contractor-ai-intake-templates) repo. Originally published as part of the [HVAC 8-point buyer test on oncrew.ai](https://oncrew.ai/blog/how-to-choose-answering-service-hvac-company). CC BY 4.0.
+This page is part of the [contractor-ai-intake-templates](https://github.com/Quirk6/contractor-ai-intake-templates) repo. Originally published as part of the [HVAC 8-point buyer test on oncrew.ai](https://oncrew.ai/tools/answering-service-scorecard). CC BY 4.0.
