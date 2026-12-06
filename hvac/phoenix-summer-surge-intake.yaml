@@ -5,7 +5,7 @@
 # Trade: HVAC
 # Region: Phoenix metro (Maricopa County)
 # Call type: AC failure during summer surge (June 15 through September 30)
-# Audience: configured contractor AI answering service or live receptionist running an HVAC script
+# Audience: configured contractor AI receptionist or live receptionist running an HVAC script
 
 # The Phoenix summer surge has structurally different triage than other US metros because:
 #   1. Daytime highs of 110 to 118 degrees turn AC failure into a public-health risk
@@ -80,7 +80,7 @@ intake_fields:
       - breaker_tripped
   - field: service_address
     type: free_text
-    follow_up: "Any access notes — gate code, side gate latch, dog on property, parking?"
+    follow_up: "Any access notes, such as a gate code, side gate latch, dog on property, or parking?"
   - field: callback_number
     type: phone
 

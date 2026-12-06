@@ -4,7 +4,7 @@
 
 # Trade: Plumbing
 # Call type: Active flooding / burst pipe / water emergency
-# Audience: configured contractor AI answering service or live receptionist
+# Audience: configured contractor AI receptionist or live receptionist
 
 greeting: "Thanks for calling {business_name}. I'm the AI receptionist. How can I help?"
 
@@ -51,7 +51,7 @@ intake_fields:
     options: ["working", "partial", "off", "gas_water_heater_concern"]
   - field: service_address
     type: free_text
-    follow_up: "Any access notes — gate code, dog on property?"
+    follow_up: "Any access notes, such as a gate code or dog on property?"
   - field: callback_number
     type: phone
 

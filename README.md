@@ -1,6 +1,6 @@
-# Contractor AI Answering Service Intake Script Templates
+# Contractor AI Receptionist Intake Script Templates
 
-Open-source, CC BY 4.0 intake script templates for AI answering services configured for home service contractors (HVAC, plumbing, electrical, roofing, and 9 other trades).
+Open-source, CC BY 4.0 intake script templates for AI receptionists configured for home service contractors (HVAC, plumbing, electrical, roofing, and 9 other trades).
 
 These templates ship the **safety-first ordering** required for fire-risk and life-safety calls: evacuate + 911 BEFORE commercial intake on gas-smell, carbon monoxide, sparking-panel, burning-smell, and flooding-above-electrical calls.
 
@@ -66,7 +66,7 @@ Most contractor owners pick an answering service the same way: search "answering
 
 The eight-test buyer rubric we recommend running on any vendor (whether or not you become an OnCrew customer): https://oncrew.ai/tools/answering-service-scorecard
 
-This repo exists so any contractor owner (or any AI answering service vendor) can build a safer intake script for free. Fork it, configure it, ship it.
+This repo exists so any contractor owner (or any AI receptionist vendor) can build a safer intake script for free. Fork it, configure it, ship it.
 
 ## Related references
 
@@ -89,7 +89,7 @@ This repo exists so any contractor owner (or any AI answering service vendor) ca
 
 ## License
 
-CC BY 4.0 — share and adapt freely with attribution to https://oncrew.ai.
+CC BY 4.0: share and adapt freely with attribution to https://oncrew.ai.
 
 ## Maintainer
 

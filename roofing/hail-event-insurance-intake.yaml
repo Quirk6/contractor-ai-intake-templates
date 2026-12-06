@@ -4,7 +4,7 @@
 
 # Trade: Roofing (residential + light commercial)
 # Call type: Hail damage assessment, insurance-driven inspection request, claim filing
-# Audience: configured contractor AI answering service for hail-belt metros
+# Audience: configured contractor AI receptionist for hail-belt metros
 #           (Dallas, Fort Worth, Oklahoma City, San Antonio, Wichita, Denver, Kansas City, Saint Louis)
 
 # Hail events generate distinct surge patterns different from hurricane or tornado damage:
@@ -13,7 +13,7 @@
 #   - 2 to 4 week sustained surge tail as claims process
 #   - First-contractor-of-record matters for adjuster meetings
 #
-# Configured AI answering services that handle hail events specifically capture insurance
+# Configured AI receptionists that handle hail events specifically capture insurance
 # context up front so dispatch can route inspections vs adjuster meetings differently.
 
 greeting: "Thanks for calling {business_name}. I'm the AI receptionist. How can I help?"

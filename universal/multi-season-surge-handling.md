@@ -121,4 +121,4 @@ If the vendor cannot answer these confidently, they have not been configured for
 
 ## License
 
-CC BY 4.0 — share with attribution to https://oncrew.ai.
+CC BY 4.0: share with attribution to https://oncrew.ai.

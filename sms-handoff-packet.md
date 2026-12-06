@@ -1,6 +1,6 @@
 # On-Call SMS Handoff Packet Structure
 
-When an AI answering service hands off an urgent call to the on-call tech, the SMS packet structure matters. A late or thin packet loses jobs and slows response. A complete packet lets the on-call tech roll with full context.
+When an AI receptionist hands off an urgent call to the on-call tech, the SMS packet structure matters. A late or thin packet loses jobs and slows response. A complete packet lets the on-call tech roll with full context.
 
 ## Recommended structure
 
@@ -31,9 +31,9 @@ Transcript: {transcript_url}
 
 ## Anti-patterns to avoid
 
-- **One-line SMS**: "Call John at 555-1234, urgent" — too thin, on-call has to re-intake
+- **One-line SMS**: "Call John at 555-1234, urgent" (too thin; on-call has to re-intake)
 - **Wrong priority order**: putting commercial fields above safety state
-- **Free-form prose**: "Mrs. Smith called and said there was a leak in her..." — slower to scan than structured fields
+- **Free-form prose**: "Mrs. Smith called and said there was a leak in her..." (slower to scan than structured fields)
 - **Multi-step pages**: paging the on-call tech via call-then-page is slower than direct SMS
 
 ## Reference

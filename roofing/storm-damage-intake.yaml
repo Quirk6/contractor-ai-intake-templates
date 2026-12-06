@@ -4,7 +4,7 @@
 
 # Trade: Roofing (residential + light commercial)
 # Call type: Storm damage (hail, high wind, tornado, hurricane, microburst, severe thunderstorm)
-# Audience: configured contractor AI answering service or live receptionist running a roofing script
+# Audience: configured contractor AI receptionist or live receptionist running a roofing script
 
 # Roofing storm calls have unique surge dynamics: a single storm cell across a metro generates
 # 20 to 50x normal daily call volume in a 6-hour window. The intake must capture insurance
@@ -42,12 +42,12 @@ triage:
           active_leak_storm_ongoing: NEXT_SAFE_WINDOW
       visible_roof_damage_no_leak:
         follow_ups:
-          - "What damage can you see — missing shingles, tree limb, hail, lifted ridge cap?"
+          - "What damage can you see: missing shingles, a tree limb, hail, or a lifted ridge cap?"
           - "Have you been on the roof, or are you describing from the ground?"
         urgency_rules: SCHEDULE_INSPECTION_24_48H
       tree_or_debris_on_roof:
         follow_ups:
-          - "How large — branch, large limb, full tree?"
+          - "How large is it: a branch, large limb, or full tree?"
           - "Is it actively pressing down or is it stable?"
           - "Any visible roof penetration?"
         urgency_rules: SAME_DAY_OR_EMERGENCY_TARP
@@ -59,7 +59,7 @@ triage:
 intake_fields:
   - field: storm_event_name
     type: free_text
-    prompt: "Which storm — date and rough event type if you know it?"
+    prompt: "Which storm was it, including the date and event type if you know it?"
   - field: storm_event_type
     options: ["hail", "high_wind", "tornado", "hurricane", "microburst", "severe_thunderstorm", "ice_storm", "unknown"]
   - field: active_leak_status
@@ -90,7 +90,7 @@ intake_fields:
     options: ["1_story", "2_story", "3_or_more"]
   - field: service_address
     type: free_text
-    follow_up: "Any access notes — gate code, dogs, parking, road conditions if storm impacted neighborhood?"
+    follow_up: "Any access notes, such as a gate code, dogs, parking, or road conditions if the storm impacted the neighborhood?"
   - field: callback_number
     type: phone
   - field: callback_window

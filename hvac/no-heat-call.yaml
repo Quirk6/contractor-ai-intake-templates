@@ -4,7 +4,7 @@
 
 # Trade: HVAC
 # Call type: No-heat emergency
-# Audience: configured contractor AI answering service or live receptionist running a HVAC script
+# Audience: configured contractor AI receptionist or live receptionist running a HVAC script
 
 greeting: "Thanks for calling {business_name}. I'm the AI receptionist. How can I help?"
 
@@ -50,7 +50,7 @@ intake_fields:
     type: free_text
   - field: service_address
     type: free_text
-    follow_up: "Any access notes — gate code, side gate latch, dog on property?"
+    follow_up: "Any access notes, such as a gate code, side gate latch, or dog on property?"
   - field: callback_number
     type: phone
   - field: callback_window

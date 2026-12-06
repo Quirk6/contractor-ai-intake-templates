@@ -4,7 +4,7 @@
 
 # Trade: Electrical (residential)
 # Call type: Panel failure, partial power loss, arc fault, burning smell at panel
-# Audience: configured contractor AI answering service or live receptionist running an electrical script
+# Audience: configured contractor AI receptionist or live receptionist running an electrical script
 
 # Electrical calls have a stricter safety-first ordering than HVAC because arc fault and
 # burning smell can mean an active fire risk. The intake must capture safety state BEFORE
@@ -86,7 +86,7 @@ intake_fields:
       - none
   - field: service_address
     type: free_text
-    follow_up: "Any access notes — gate code, side gate, dog on property?"
+    follow_up: "Any access notes, such as a gate code, side gate, or dog on property?"
   - field: callback_number
     type: phone
   - field: callback_window

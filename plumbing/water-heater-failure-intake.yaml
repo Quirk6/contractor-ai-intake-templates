@@ -4,7 +4,7 @@
 
 # Trade: Plumbing (residential)
 # Call type: Water heater failure (no hot water, leak, gas-water-heater pilot, T&P valve discharge, suspected gas leak)
-# Audience: configured contractor AI answering service or live receptionist running a plumbing script
+# Audience: configured contractor AI receptionist or live receptionist running a plumbing script
 
 # Water heater calls have specific safety triggers (gas smell at the heater, T&P relief valve
 # discharging, scalding from runaway temp) that require evacuate-first ordering. The intake
@@ -90,7 +90,7 @@ intake_fields:
     options: ["dialysis_with_hot_water_need", "infant_bath", "elderly_bathing", "none"]
   - field: service_address
     type: free_text
-    follow_up: "Any access notes — gate code, side gate, dog on property, parking?"
+    follow_up: "Any access notes, such as a gate code, side gate, dog on property, or parking?"
   - field: callback_number
     type: phone
   - field: callback_window

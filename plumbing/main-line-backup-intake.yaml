@@ -5,7 +5,7 @@
 # Trade: Plumbing (residential)
 # Call type: Main sewer line backup, multiple-fixture backup, raw sewage in home,
 #            cleanout overflow, root intrusion, broken main
-# Audience: configured contractor AI answering service or live receptionist running a plumbing script
+# Audience: configured contractor AI receptionist or live receptionist running a plumbing script
 
 # Main-line backups are high-stakes plumbing calls. Raw sewage in the home is a biohazard
 # event with insurance and occupant-safety implications. The intake must capture WHICH
@@ -36,7 +36,7 @@ triage:
     branches:
       single_fixture_clog:
         follow_ups:
-          - "Which fixture — sink, toilet, shower, tub?"
+          - "Which fixture: sink, toilet, shower, or tub?"
           - "Other fixtures still draining normally?"
         urgency_rules: SCHEDULE_NORMAL_OR_SAME_DAY
       multiple_fixture_backup_likely_main:
@@ -107,7 +107,7 @@ intake_fields:
     options: ["home_warranty", "insurance_claim_likely", "neither", "unsure"]
   - field: service_address
     type: free_text
-    follow_up: "Any access notes — gate code, side gate, dog on property, parking?"
+    follow_up: "Any access notes, such as a gate code, side gate, dog on property, or parking?"
   - field: callback_number
     type: phone
   - field: callback_window
