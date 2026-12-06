@@ -101,5 +101,6 @@ Abe (founder, [OnCrew](https://oncrew.ai)). Contributions welcome via PR.
 - [2026 US Contractor Phone Coverage Benchmark (7,749 Websites, CC-BY-4.0 GitHub Repo)](https://github.com/Quirk6/contractor-phone-coverage-benchmark-2026)
 - [5-Test Answering Service Scorecard](https://oncrew.ai/tools/answering-service-scorecard)
 - [Storm-Week Surge Bill Simulator](https://oncrew.ai/tools/storm-week-bill-simulator)
-- [Answering Service Pricing Index (74 Verified Vendors: 53 published-rate + 21 quote-only)](https://oncrew.ai/answering-service-pricing-index)
+- [Answering Service Pricing Index (80 Verified Vendors: 58 published-rate + 22 quote-only)](https://oncrew.ai/answering-service-pricing-index)
+- [Free 14-Trade Contractor Phone Audit (A-F Grade, Zero Login)](https://oncrew.ai/tools/phone-audit)
 - Test live without signing up: dial `(213) 319-5075` or visit [oncrew.ai/demo](https://oncrew.ai/demo).
